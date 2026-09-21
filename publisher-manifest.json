@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c09a594d47044e85eeea41a4",
+  "owner": "uccstkhy",
+  "repo": "page-32710cc313ac148bb038f3f5",
+  "title": "翻墙机场(GFWAirPort)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "32710cc313ac148bb038f3f5",
+      "a": "翻墙机场(GFWAirPort)",
+      "b": "2027官方最新地址导航",
+      "entity": "翻墙机场(GFWAirPort)",
+      "brand": "翻墙机场(GFWAirPort)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bf68ef8718d0f6e105a3567a83f1bb82e3a5c13b21b13de113a10e89612355e3",
+      "content": {
+        "primary_entity": "翻墙机场(GFWAirPort)",
+        "keyword1": "翻墙机场(GFWAirPort)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按手机、电脑和路由器三类设备选择客户端，参照对应文档导入订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选定套餐后按设备文档配置订阅，即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置订阅",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置与套餐对比展开，翻墙机场(GFWAirPort)提供基础版、旗舰版与团队版三档订阅，覆盖 100GB 至 1000GB 月流量和 3 至 20 台设备在线需求，用户可按手机、电脑或路由器场景挑选客户端并导入订阅链接完成配置。",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量与订阅周期三个角度对比，便于快速定位合适档位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，适合单人或双人日常浏览使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，含 IPLC 专线，适合游戏与高清流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，含 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按周期选档",
+          "AI_GUIDE_INTRO": "先确认使用场景，再对照套餐参数，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "配置三步",
+          "AI_HERO_INTRO": "翻墙机场(GFWAirPort)提供多档海外加速订阅，覆盖不同流量与设备需求，手机、电脑与路由器均可按客户端文档导入订阅，按场景选择套餐能让线路分配更合理。",
+          "AI_HERO_SUBTITLE": "多档订阅按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "按设备选客户端",
+          "AI_HIGHLIGHT_3": "年付更省费用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年含 100GB 与 3 台设备；旗舰版 ¥35/月或 ¥350/年含 300GB 与 5 台设备，IPLC 专线适合游戏加速；团队版 ¥85/月或 ¥850/年含 1000GB 与 20 台设备，支持企业定制路由。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量、在线设备数量和计费周期，从基础版、旗舰版、团队版中挑选一档订阅。",
+          "AI_STEP_TEXT_2": "确认所用手机、电脑或路由器所需的客户端类型，阅读对应平台文档中的适配要求。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅链接，保存配置后切换节点测试连接状态。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "多档海外加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三个套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "先看设备数量：3 台以内选基础版，5 台左右选旗舰版，20 台可选团队版。再对照月流量，基础版 100GB 适合轻度使用，旗舰版 300GB 适合日常多设备，团队版 1000GB 适合多人共用。",
+          "AI_FAQ_QUESTION_2": "套餐支持哪些设备？",
+          "AI_FAQ_ANSWER_2": "套餐按同时在线的设备数量区分，具体可用的设备类型取决于所选客户端。手机、电脑、平板等常用终端可在对应系统中选择客户端，并按文档导入订阅使用。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按 ¥15、¥35、¥85 三档按月计费，年付则分别按 ¥150、¥350、¥850 一次性支付一年，折算每月费用更低。流量和设备权益在对应套餐内保持一致。",
+          "AI_FAQ_QUESTION_4": "订阅地址怎么导入客户端？",
+          "AI_FAQ_ANSWER_4": "在所用客户端中找到订阅或配置导入入口，粘贴订阅地址后更新节点列表，再选择节点连接。不同客户端的菜单名称和位置不完全相同，按对应文档操作即可。",
+          "AI_FAQ_QUESTION_5": "流量用完后可以升级套餐吗？",
+          "AI_FAQ_ANSWER_5": "套餐按流量档位区分，当月流量接近上限时可根据设备数量和用量考虑改选更高一档。具体升级方式与生效时间可参考订阅说明或联系支持渠道确认。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wqlreyk.cn",
+    "host": "wqlreyk.cn"
+  },
+  "file_hashes": {
+    "index.html": "bd1cb8b8ee982c31fcd1e867ec1a8e22d9966995e7bad5a2dd683f1663eacd51",
+    "sitemap.xml": "bfcb8c3c138fb3f7b7a3d4a18b4dbc994a536fa1082b364c31512320551826f8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d3084580c387181e5d5b17101e690faff588201e44bfa41d980f50f881d43561",
+    "robots.txt": "69cabd26ab015d050574a88055f2dae9f94295958b1bf641e903ac8849f09c56",
+    "b584f6044150036d37c30f87c7a2dc4d.txt": "6502385faadb3beed0d200f2255dd8e7fdac5bf1f8c2098c441e8bbae9429536"
+  },
+  "revision": "11e724d189340716958aac528eb3059c63351c2cce9806b3ebc01a637f235b6b"
+}
